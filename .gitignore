@@ -1,0 +1,14 @@
+# Generated ISO build state and VM disks
+build/
+
+# Python caches and local tooling output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local screenshot capture state
+tools/shots/
+
+# Editor and OS files
+.DS_Store
+*.swp

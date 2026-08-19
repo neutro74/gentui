@@ -1,0 +1,63 @@
+{
+  "hostname": "gentoo-server",
+  "timezone": "UTC",
+  "locale": "en_US.UTF-8",
+  "keymap": "us",
+  "root_password": "",
+  "users": [
+    {
+      "name": "admin",
+      "password": "",
+      "groups": [
+        "wheel",
+        "audio",
+        "video",
+        "usb",
+        "portage"
+      ],
+      "shell": "/bin/bash",
+      "sudo": true
+    }
+  ],
+  "init_system": "systemd",
+  "stage3_flavor": "",
+  "profile": "",
+  "disk": {
+    "device": "/dev/sda",
+    "wipe": true,
+    "scheme": "auto",
+    "root_fs": "ext4",
+    "esp_size_mib": 1024,
+    "swap_mode": "partition",
+    "swap_size_mib": 4096,
+    "encrypt": false,
+    "encrypt_password": "",
+    "btrfs_subvolumes": true,
+    "separate_home": false,
+    "home_size_mib": 0
+  },
+  "desktop": "none",
+  "window_manager": "",
+  "gpu_driver": "vm",
+  "bundles": [
+    "ssh",
+    "gentoolkit"
+  ],
+  "extra_packages": [],
+  "bootloader": "grub",
+  "uefi": true,
+  "kernel": "gentoo-kernel-bin",
+  "install_firmware": true,
+  "install_microcode": true,
+  "use_binpkgs": true,
+  "binhost_variant": "x86-64",
+  "makeopts": "-j4",
+  "accept_license": [
+    "*"
+  ],
+  "extra_use": [],
+  "video_cards": "",
+  "network_manager": "dhcpcd",
+  "timesync": true,
+  "schema_version": 1
+}
